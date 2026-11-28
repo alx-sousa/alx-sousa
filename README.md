@@ -2,8 +2,6 @@
 
 **Embedded Systems · Firmware · Electronics · HW/FW Integration · Testing & Validation**
 
-Mechatronics engineering graduate based in Mexico, with a technical background in electronics. Engineering studies completed at Instituto Tecnológico Superior de Comalcalco; degree conferral in progress.
-
 ## About me
 
 I work close to hardware: understanding the problem, choosing an architecture, integrating electronics and firmware, debugging unexpected behavior, and documenting what the system actually does.
