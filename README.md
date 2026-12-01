@@ -37,7 +37,7 @@ A living collection of tools from my local setup, cloud workflow and engineering
 ### 🤖 AI & creative development
 
 <p align="center">
-  <a href="https://openai.com" title="OpenAI: ChatGPT and Codex"><img src="https://cdn.simpleicons.org/openai/8DEBFA" width="42" height="42" alt="OpenAI" /></a>
+  <a href="https://openai.com" title="OpenAI: ChatGPT and Codex"><img src="./assets/ai-circuit.svg" width="42" height="42" alt="OpenAI tools" /></a>
   &nbsp;&nbsp;
   <a href="https://cursor.com" title="Cursor"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="42" height="42" alt="Cursor" /></a>
 </p>
