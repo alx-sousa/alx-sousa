@@ -109,7 +109,13 @@ I aim to make designs **functional, verifiable, manufacturable and maintainable*
 
 I distinguish design-stage work from simulation, ERC/DRC, DFM, fabrication, laboratory testing and demonstrated field operation. A completed PCB layout is not proof of a validated product.
 
-## 05 / Current learning path
+## 05 / Earlier automation and robotics work
+
+Academic and personal projects also include PLC-based tank-level control, PI/PID ball-position control, conveyor and pneumatic sequencing, stepper positioning, a servo-driven robotic arm, and mobile robots for maze navigation, line following and mini sumo.
+
+These projects established my foundation in sensors, actuators, feedback control and system integration. They are earlier engineering work; detailed public case studies are not yet available.
+
+## 06 / Current learning path
 
 My next technical progression is toward protected 24 V digital I/O, industrial remote I/O and communications, followed by CAN nodes and automated hardware testing.
 
