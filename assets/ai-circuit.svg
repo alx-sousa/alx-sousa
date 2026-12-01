@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="t">
+  <title id="t">AI circuit icon</title>
+  <g fill="none" stroke="#20D4E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 9v8M36 55v8M9 36h8M55 36h8M17 17l6 6M49 49l6 6M55 17l-6 6M23 49l-6 6"/>
+    <path d="M36 17c-9 0-16 7-16 16 0 6 3 10 8 13v7h16v-7c5-3 8-7 8-13 0-9-7-16-16-16Z"/>
+    <path d="M36 25v22M27 31h9M36 39h9M27 43h4"/>
+    <circle cx="36" cy="25" r="2.3" fill="#EF4DB8" stroke="#EF4DB8"/>
+    <circle cx="27" cy="31" r="2.3" fill="#20D4E8"/>
+    <circle cx="45" cy="39" r="2.3" fill="#EF4DB8" stroke="#EF4DB8"/>
+    <path d="M30 53h12M32 58h8"/>
+  </g>
+  <g fill="#EF4DB8"><circle cx="36" cy="5" r="2"/><circle cx="67" cy="36" r="2"/><circle cx="5" cy="36" r="2"/></g>
+</svg>
