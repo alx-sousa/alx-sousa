@@ -1,0 +1,47 @@
+name: Update contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/contribution-snake.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Generate contribution animations
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution-snake.svg?palette=github-light&color_snake=%230a9bb5&color_dots=%23edf2f5,%23c8eaf0,%2394dbe7,%2356c8d9,%230a8fa8
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%2320d4e8&color_dots=%230b1724,%23104a5f,%23167f9b,%2320b7d2,%2390f0ff
+            assets/contribution-snake.gif?color_snake=%2320d4e8&color_dots=%230b1724,%23104a5f,%23167f9b,%2320b7d2,%2390f0ff
+
+      - name: Commit updated contribution animations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-snake.svg assets/contribution-snake-dark.svg assets/contribution-snake.gif
+          if git diff --cached --quiet; then
+            echo "Contribution animations are already up to date."
+          else
+            git commit -m "chore: update contribution snake"
+            git push
+          fi
