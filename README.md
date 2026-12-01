@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/neon-engineering-header.svg" alt="Alejandro Sousa engineering portfolio, with a neon city skyline and circuit-board traces" width="100%" />
   <br/>
-  <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/7eba38587c1fea4623599f62d7baaeecc1d6eb95/assets/system-status.gif" alt="Animated systems active indicator" width="180" />
+  <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/7514df282d9fc383825d8c9eb159959265f6c831/assets/system-status.gif" alt="Animated systems active indicator" width="180" />
   <h2>MECHATRONICS ENGINEER · EMBEDDED SYSTEMS · PCB DESIGN</h2>
   <p>Hardware thinking. Firmware execution. Systems that can be tested.</p>
   <p>
