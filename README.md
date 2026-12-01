@@ -3,7 +3,7 @@
   <br/>
   <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/7514df282d9fc383825d8c9eb159959265f6c831/assets/system-status.gif" alt="Animated systems indicator" width="150" />
   <h3>HARDWARE · FIRMWARE · ENGINEERING</h3>
-  <p>Exploring the design and integration of connected electronic and electromechanical systems.</p>
+  <p>A little engineering playground for circuits, code, connected devices and electromechanical ideas.</p>
   <p>
     <img src="https://img.shields.io/badge/ELECTRONICS-0B2432?style=flat-square&labelColor=08131F" alt="Electronics" />
     <img src="https://img.shields.io/badge/EMBEDDED%20SYSTEMS-0B2432?style=flat-square&labelColor=08131F" alt="Embedded systems" />
@@ -14,15 +14,15 @@
 
 ---
 
-## Engineering domains
+## ⚡ 01 / The Engineering Workshop
 
-- **Electronics & PCB design** · Circuit design, component integration, power management and board development.
-- **Embedded systems** · Microcontrollers, firmware, sensors, interfaces and wireless communication.
+- **Electronics & PCB design** · Circuits, component integration, power management and board development.
+- **Embedded & connected systems** · Microcontrollers, firmware, sensors, interfaces and wireless communication.
 - **Automation & control** · PLCs, instrumentation, actuators, feedback systems and electromechanical integration.
 - **Mechanical design** · CAD, enclosures, assemblies and hardware integration.
-- **Testing & development** · Debugging, functional evaluation, technical documentation and iterative validation.
+- **Test bench** · Debugging, functional evaluation, technical documentation and iterative validation.
 
-## Technologies
+## 🧰 02 / The Engineer's Toolkit
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-0B2432?style=flat-square&logo=cplusplus&logoColor=8DEBFA" alt="C++" />
@@ -33,20 +33,22 @@
   <img src="https://img.shields.io/badge/Git-0B2432?style=flat-square&logo=git&logoColor=8DEBFA" alt="Git" />
 </p>
 
-## Repository index
+Tools are part of the process, not the destination. The focus is on understanding the system, choosing the right tool and making the result measurable.
 
-A collection of work across electronics, embedded development, automation, mechanical integration and experimentation.
+## 🪐 03 / Project Orbit
 
-Each repository has its own scope, documentation and development status. No single project is presented as the defining work; the repositories are intended to be explored as a whole.
+A growing constellation of work across electronics, embedded development, automation, mechanical integration and experimentation.
 
-## Development approach
+Each repository has its own scope, documentation and development status. Explore them side by side: no single project is treated as the flagship, and design-stage work is distinguished from fabricated and tested systems.
 
-**Understand → Design → Build → Measure → Improve**
+## 🔁 04 / The Build Loop
 
-Technical decisions should be grounded in requirements, component documentation, measurable behavior and validation. Design, simulation, fabrication and tested operation are treated as distinct stages.
+**Think → Design → Prototype → Test → Debug → Repeat**
+
+Engineering is iterative. Technical decisions should be grounded in requirements, component documentation, measurable behavior and validation. Design, simulation, fabrication and tested operation are treated as distinct stages.
 
 ---
 
 <div align="center">
-  <sub>ENGINEERING SYSTEMS / CONTINUOUS DEVELOPMENT</sub>
+  <sub>MAKE IT WORK · MAKE IT CLEAR · MAKE IT BETTER</sub>
 </div>
