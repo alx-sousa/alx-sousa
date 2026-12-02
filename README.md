@@ -1,13 +1,3 @@
-<div align="center">
-  <img src="./assets/neon-engineering-header.svg" alt="Engineering Playground: hardware, software, AI and automation" width="100%" />
-  <br/>
-  <img src="./assets/system-status.gif" alt="Animated laboratory status indicator" width="156" />
-  <h3>BUILD · EXPLORE · REPEAT</h3>
-  <p>Circuits, code, connected systems and ideas in motion.</p>
-</div>
-
----
-
 ## 🧪 01 / Now in the Lab
 
 <table>
